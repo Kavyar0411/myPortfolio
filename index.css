@@ -1,0 +1,517 @@
+body{
+      font-family: "Comfortaa", sans-serif;  
+       
+}
+
+.heading{
+    width:fit-content;
+    margin: 0px;
+   
+    
+}
+
+p{
+    margin:0px;
+}
+.navbar{
+    background-color: #f8f5e9;
+    
+}
+.nav-link{
+    color:grey;
+    font-weight: bold;
+  
+}
+
+#HeroSection{
+    width:100%;
+    height:85vh;
+   /* background-color: rgb(201, 205, 208);*/
+   /*background-image: linear-gradient(to right, rgb(201, 205, 208) , white);*/
+    background-image: url('./BB_img.jpeg' );
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-bottom-left-radius: 35px;
+    border-bottom-right-radius: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.HeroSectionContent{
+  /*width: fit-content; 
+   display: flex;
+   flex-direction: column;
+   align-items: center;*/  
+   position: absolute; /* Position the background text */
+  
+  background: rgb(0, 0, 0); /* Fallback color */
+  background: rgba(0, 0, 0, 0.5); /* Black background with 0.5 opacity */
+  color: #f1f1f1; /* Grey text */
+  width: 100%; /* Full width */
+  height: 85%;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;  
+      
+ 
+}
+
+.HeroSectionContent p{
+    
+    text-align: center;
+
+}
+
+.myImageCircle{
+    border-radius: 50%;
+    height: 250px;
+    width:250px;
+    border: 5px white soild;
+    margin-bottom: 20px;
+}
+
+.HeroSectionContent p{
+    font-weight: 800;
+    font-size: 24px;
+   
+}
+
+/* .focus-text1{
+    font-weight: 800;
+    font-size: 50px;
+
+} */
+.focus-text-t{
+  font-weight: 800;
+  animation: text 6s 1;
+  font-size: 70px;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: rgb(183, 162, 6);
+   
+
+}
+
+@keyframes text {
+    0%{
+        color:black;
+        margin-bottom: -40px;
+    }
+    30%{
+        letter-spacing: 25px;
+        margin-bottom: -40px;
+    }
+  
+    
+}
+
+.heroButtons{
+    background:black;
+    color: white;
+    padding: 8px 25px;
+    font-weight: bolder;
+    border-radius: 20px;
+}
+.heroButtons:hover{
+    border: 1px white solid;
+    
+
+}
+
+/* About me Section */
+
+#aboutMeSection{
+    display: flex;
+    justify-content: space-between;
+    width:85%;
+    margin:auto;
+
+}
+
+.aboutP1,.aboutP2{
+    width: 47%;
+    border: 1px white soild;
+}
+.aboutP1{
+    text-align: center;
+}
+.aboutP2 p{
+    margin-top: 40px;
+   font-size:larger;
+   transform: translateX(0);
+
+    animation: aboutMe linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+@keyframes aboutMe {
+    to{
+    transform:translateX(-100px);
+    transition: 2s;
+    }
+
+    
+}
+
+.aboutP1 img{
+    border-radius: 10px;
+    
+}
+
+
+/* skills Section */
+
+#skillsSection{
+    width: 85%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+
+.skillsDiv{
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    display: flex;
+    min-height: 100px;
+
+    transform:scale(0.8);
+
+    animation: scaleFrom linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+
+}
+@keyframes scaleFrom {
+    to{
+        transform: scale(0.5);
+        transition: 2s;
+    }
+    
+}
+
+/* .skillsDiv:hover{
+    transform: scale(1.1);
+    transition: 2s;
+} */
+
+
+.skillsDiv .p1{
+    width:25%;
+    background: #f8f5e9;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 700;
+    
+}
+
+.skillsDiv .p2{
+    width: 75%;
+    font-size: 23px;
+}
+
+.skillsList{
+    display: flex;
+    list-style-type: none;
+    gap:10px;
+}
+
+/* Project Section */
+#ProjectSection{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+}
+.Project1{
+    width: 85%;
+    display: flex;
+    margin: auto;
+    padding: 15px;
+    box-shadow:4px 4px 4px rgba(0,0,0,0.25);
+    border-radius: 15px; 
+    gap:30px;
+
+    animation: slideFromRight linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+@keyframes slideFromRight {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.Project2{
+    width: 85%;
+    display: flex;
+    margin: auto;
+    padding: 15px;
+    box-shadow:4px 4px 4px rgba(0,0,0,0.25);
+    border-radius: 15px; 
+    animation: slideFromLeft linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+@keyframes slideFromLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+.Project .p1{
+    width: 50%;
+    text-align: center;
+   
+}
+.Project .p1 img{
+    border-radius: 10px;
+}
+.Project .p2{
+    width: 50%;
+}
+
+.gitHubButton{
+    border-radius: 20px;
+    background: black;
+    color: white;
+    padding: 6px 15px;
+    font-size: 18px;
+}
+.gitHubButton:hover{
+  background-color: #f8f5e9;
+    
+}
+
+
+
+/* Contact Section */
+
+#ContactSection{
+
+    width: 100%;
+    margin: auto;
+    min-height: 200px;
+    background:#555;
+    color: white;
+    padding: 10px;
+    margin-top: 75px;;
+}
+
+.contactDivOne{
+    background:#f44336;
+    width:30%;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap:15px;
+    padding: 10px;
+    border-radius: 10px;
+}
+ 
+.contactDivTwo{
+    background: #0177b4;
+    width:30%;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap:15px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.contactDivThree{
+    background:#04AA6D;
+    width:30%;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap:15px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.contactContact a{
+    color:white;
+    text-decoration: none;
+}
+
+.contactDivOne:hover,.contactDivTwo:hover,.contactDivThree:hover{
+    cursor: pointer;
+  transform: scale(1.1);
+  transition: 1s;
+
+}
+
+.ContactButtons{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.contactLogo img{
+    border-radius: 50%;
+}
+
+/* footer */
+footer{
+    background:black;
+    padding: 25px;
+    color: white;
+    text-align: center;
+   /* margin-top: 75px;*/
+}
+
+
+
+
+/* Repeating typing animation */
+#HeroSection .HeroSectionContent p:nth-of-type(2) .focus-text{
+    display: inline-block;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 3px solid #f8f5e9;   /* cursor */
+    width: 0;
+    animation: typing 4s steps(26, end) infinite,
+               blink 0.7s step-end infinite;
+}
+
+/* typing + deleting */
+@keyframes typing {
+    0% {
+        width: 0;
+    }
+    40% {
+        width: 26ch;   /* fully typed */
+    }
+    60% {
+        width: 26ch;   /* pause */
+    }
+    100% {
+        width: 0;      /* delete */
+    }
+}
+
+/* cursor blink */
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+
+
+
+
+
+/* Mobil view */
+ @media only screen and (max-width: 768px){
+    .navbar{
+        width: 100%;
+    }
+    .navbar-toggler{
+        border-color:#f8f5e9;
+    }
+    .responsive-hr {
+        width: 90%;
+      }
+
+    #aboutMeSection{
+        flex-direction: column;
+        border: 1px black soild;
+    }
+
+    .aboutP1,.aboutP2{
+        width: 100%;
+       
+    }
+    .aboutP1{
+        text-align: center;
+    
+    }
+    .aboutP1 img{
+        border-radius: 10px;
+    }
+    .aboutP2{
+        padding: 10px;
+        margin-top: 15px;
+        text-align: left;
+    }
+
+    .skillsDiv{
+        flex-direction: column;
+    }
+
+    .skillsList{
+        width: 100%;
+        flex-wrap: wrap;
+        margin-top: 25px;
+    }
+
+    .skillsDiv .p1{
+        width:100%;
+        background: #f8f5e9;
+        text-align: center;
+        font-size: 25px;
+        font-weight: 700;
+    }
+    
+    .skillsDiv .p2{
+        width: 100%;
+        font-size: 23px;
+    }
+
+    .Project1{
+      flex-direction: column;
+    }
+    .Project2{
+        flex-direction: column;
+      }
+    
+    .Project .p1{
+        width: 100%;
+    }
+    .Project1 .p1 img{
+       width: 300px;
+    }
+    .Project2 .p1 img{
+        width: 300px;
+     }
+
+    .Project .p2{
+        width: 100%;
+    }
+
+    .ContactButtons{
+       flex-direction: column;
+    }
+
+    .contactDivOne{
+        width:100%;
+        
+    }
+     
+    .contactDivTwo{
+        width:100%;
+    }
+
+    .contactDivThree{
+        width:100%;
+    }
+
+    
+ }
